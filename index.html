@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jenil Padshala | Personal Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="site-kicker">Personal &amp; professional page</p>
+      <h1>Jenil Padshala</h1>
+      <p class="tagline">
+        M.Tech Computer Science and Information Security, IIIT Hyderabad
+      </p>
+      <p class="contact-line">
+        <a href="tel:+919586009614">+(91) 958-600-9614</a>
+        <span aria-hidden="true"> | </span>
+        <a href="mailto:jenilpadshala@gmail.com">jenilpadshala@gmail.com</a>
+        <span aria-hidden="true"> | </span>
+        <a href="https://linkedin.com/in/jenil-padshala">LinkedIn</a>
+        <span aria-hidden="true"> | </span>
+        <a href="https://github.com/JenilPadshala">GitHub</a>
+      </p>
+    </header>
+
+    <nav aria-label="Page sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About myself</h2>
+        <p>
+          I am an M.Tech student in Computer Science and Information Security at
+          IIIT Hyderabad. I work on machine learning and systems, from research
+          prototypes to full-stack applications.
+        </p>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <article>
+          <h3>IIIT Hyderabad, Hyderabad, TS</h3>
+          <p>
+            <strong
+              >Master of Technology in Computer Science and Information
+              Security</strong
+            >
+          </p>
+          <p>2026 – 2028</p>
+        </article>
+        <article>
+          <h3>SRM University AP, Amaravati, AP</h3>
+          <p>
+            <strong
+              >Bachelor of Technology in Computer Science and
+              Engineering</strong
+            >
+          </p>
+          <p>2021 – 2025 | CGPA: 9.06 / 10.0</p>
+        </article>
+        <article>
+          <h3>Atmiya Vidya Mandir, Surat, GJ</h3>
+          <p><strong>AISSCE (12th Grade)</strong></p>
+          <p>2020 – 2021 | Percentage: 95.4%</p>
+        </article>
+        <article>
+          <h3>Atmiya Vidya Mandir, Surat, GJ</h3>
+          <p><strong>AISSE (10th Grade)</strong></p>
+          <p>2018 – 2019 | Percentage: 94.0%</p>
+        </article>
+      </section>
+
+      <section id="experience">
+        <h2>Work experience</h2>
+        <article>
+          <h3>AIML Research Intern</h3>
+          <p>Carnegie Mellon University, Pittsburgh, PA, USA</p>
+          <p>June 2024 – July 2024</p>
+          <ul>
+            <li>
+              Engineered a multi-modal time-series pipeline in PyTorch to
+              analyze 12-lead ECG signals, integrating temporal sequence data
+              with static patient clinical metrics.
+            </li>
+            <li>
+              Developed and optimized an LSTM-RNN architecture that achieved
+              89.1% diagnostic accuracy, mitigating data sparsity and missing
+              values during exploratory pre-processing.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <article>
+          <h3>Scalar Autograd Engine</h3>
+          <p>C++, Python, Pybind11, Git | June 2026</p>
+          <ul>
+            <li>
+              Developed a decoupled, lightweight automatic differentiation
+              engine in C++ using custom Value containers linked via weak
+              pointers to prevent cyclic memory references.
+            </li>
+            <li>
+              Implemented a reverse-mode automatic differentiation backend using
+              an iterative depth-first search topological sort to compute
+              gradients over multi-variable directed acyclic graphs.
+            </li>
+            <li>
+              Supported core arithmetic operations via operator overloading,
+              with correctness checked through a multi-variable calculus test
+              suite.
+            </li>
+            <li>
+              Exposed the C++ backend to Python using Pybind11 for high-level
+              experimentation and validation against popular deep learning
+              frameworks.
+            </li>
+          </ul>
+        </article>
+        <article>
+          <h3>Real-Time Visual Assistance System</h3>
+          <p>
+            Python, Raspberry Pi 5, YOLOv11n, OpenCV, VLMs | February 2025 – May
+            2025
+          </p>
+          <ul>
+            <li>
+              Engineered an edge-AI assistive device on a Raspberry Pi 5 with a
+              Hailo-8 AI accelerator to provide real-time spatial awareness and
+              multi-modal feedback for visually impaired individuals.
+            </li>
+            <li>
+              Deployed a concurrent vision pipeline for object detection
+              (YOLOv11n), multi-object tracking, and monocular depth estimation,
+              delivering 29 FPS at 720p.
+            </li>
+            <li>
+              Built an offline voice interface with Vosk for wake-word and
+              command transcription, integrated with a Mistral LLM to parse user
+              intent.
+            </li>
+            <li>
+              Constructed a text pipeline with OpenCV deskewing, EasyOCR, and
+              LLM post-processing before speech synthesis, plus a cloud
+              scene-understanding module using LLaVA-13B hosted via Ollama on
+              Azure.
+            </li>
+          </ul>
+        </article>
+        <article>
+          <h3>NFC-Based Attendance System</h3>
+          <p>
+            FastAPI, React, PostgreSQL, Azure, GitHub Actions | October 2024 –
+            November 2024
+          </p>
+          <ul>
+            <li>
+              Developed a full-stack web application linking a React frontend
+              with a FastAPI backend to automate classroom attendance via NFC
+              tag scans.
+            </li>
+            <li>
+              Designed a relational PostgreSQL schema for role-based users,
+              course enrollments, and daily session tracking.
+            </li>
+            <li>
+              Configured CI/CD with GitHub Actions to build and deploy frontend,
+              backend, and database modules to Azure App Services.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="skills">
+        <h2>Technical skills</h2>
+        <article>
+          <h3>Languages</h3>
+          <ul>
+            <li>C / C++</li>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Java</li>
+            <li>Shell scripting</li>
+          </ul>
+        </article>
+        <article>
+          <h3>ML &amp; data science</h3>
+          <ul>
+            <li>PyTorch</li>
+            <li>OpenCV</li>
+            <li>Scikit-learn</li>
+            <li>NumPy</li>
+            <li>Pandas</li>
+            <li>Matplotlib</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Web technologies and databases</h3>
+          <ul>
+            <li>FastAPI</li>
+            <li>Streamlit</li>
+            <li>Express.js</li>
+            <li>Node.js</li>
+            <li>JavaScript</li>
+            <li>MySQL</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Cloud and DevOps</h3>
+          <ul>
+            <li>Docker</li>
+            <li>AWS</li>
+            <li>Google Cloud Platform</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="certifications">
+        <h2>Certifications</h2>
+        <article>
+          <h3>Machine Learning Specialization</h3>
+          <p>DeepLearning.AI, Stanford University (Coursera) | November 2024</p>
+        </article>
+        <article>
+          <h3>Linear Algebra for Machine Learning and Data Science</h3>
+          <p>DeepLearning.AI, Stanford University (Coursera) | January 2024</p>
+        </article>
+      </section>
+
+      <section id="interests">
+        <h2>Hobbies and interests</h2>
+        <article>
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Abstract photography </li>
+            <li>Playing basketball and volleyball</li>
+            <li>Traveling and exploring new places</li>
+            <li>Cooking simple Gujarati meals</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Interests</h3>
+          <ul>
+            <li>Internal Working of PyTorch Library</li>
+            <li>GPU Programming</li>
+            <li>Low level programming</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="gallery">
+        <h2>Picture gallery</h2>
+        <p>Here are some of the pictures I have clicked!</p>
+        <div class="gallery">
+          <figure>
+            <img src="images/MIT_CS2.jpeg" alt="MIT CSAIL Building" />
+            <figcaption>MIT CSAIL Building</figcaption>
+          </figure>
+          <figure>
+            <img src="images/MIT_CS.jpeg" alt="MIT CSAIL Building side view" />
+            <figcaption>MIT CSAIL Building side view</figcaption>
+          </figure>
+          <figure>
+            <img src="images/Pitt.jpeg" alt="Pittsburgh skyline" />
+            <figcaption>Pittsburgh skyline 🌃</figcaption>
+          </figure>
+          <figure>
+            <img src="images/flight.jpg" alt="Sunrise view from flight" />
+            <figcaption>Sunrise view from flight 🛫</figcaption>
+          </figure>
+          <figure>
+            <img src="images/lions.jpg" alt="Lions in Africa" />
+            <figcaption>Lions in Africa 🦁</figcaption>
+          </figure>
+          <figure>
+            <img src="images/elephants.jpg" alt="Elephants in Africa" />
+            <figcaption>Elephants in Africa 🐘</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="contact-intro">
+          Prefer email for the first message. Phone, LinkedIn, and GitHub work too.
+        </p>
+        <address class="contact-grid">
+          <a class="contact-card" href="mailto:jenilpadshala@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">jenilpadshala@gmail.com</span>
+            <span class="contact-hint">Best way to reach me</span>
+          </a>
+          <a class="contact-card" href="tel:+919586009614">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+(91) 958-600-9614</span>
+            <span class="contact-hint">Call or message</span>
+          </a>
+          <a
+            class="contact-card"
+            href="https://linkedin.com/in/jenil-padshala"
+          >
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">jenil-padshala</span>
+            <span class="contact-hint">Professional profile</span>
+          </a>
+          <a class="contact-card" href="https://github.com/JenilPadshala">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">JenilPadshala</span>
+            <span class="contact-hint">Code and projects</span>
+          </a>
+        </address>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Jenil Padshala — personal GitHub Pages site. Last updated August 2026.
+      </p>
+    </footer>
+  </body>
+</html>

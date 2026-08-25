@@ -1,0 +1,282 @@
+:root {
+    --bg: #f4f1ea;
+    --surface: #fffdf8;
+    --ink: #1d2430;
+    --muted: #5b6573;
+    --accent: #1f5c4d;
+    --accent-soft: #d7efe6;
+    --line: #d8d0c4;
+    --max: 52rem;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--bg);
+}
+
+header,
+nav,
+main,
+footer {
+    max-width: var(--max);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+header {
+    padding-top: 2.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.site-kicker {
+    margin: 0 0 0.35rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-family: system-ui, sans-serif;
+    color: var(--accent);
+}
+
+h1 {
+    margin: 0 0 0.4rem;
+    font-size: 2.4rem;
+    line-height: 1.15;
+}
+
+.tagline,
+.contact-line {
+    margin: 0.25rem 0;
+    color: var(--muted);
+}
+
+.contact-line {
+    font-family: system-ui, sans-serif;
+    font-size: 0.95rem;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #f4f1ea;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+    font-size: 0.9rem;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    text-decoration-thickness: 2px;
+}
+
+main {
+    padding-bottom: 3rem;
+}
+
+section {
+    padding-top: 2rem;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2rem;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    margin: 0 0 1rem;
+    font-size: 1.55rem;
+}
+
+h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.1rem;
+}
+
+article {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    padding: 1rem 1.1rem;
+    margin-bottom: 0.85rem;
+}
+
+article p {
+    margin: 0.2rem 0;
+}
+
+article ul {
+    margin: 0.6rem 0 0;
+    padding-left: 1.2rem;
+}
+
+#skills {
+    display: grid;
+    gap: 0.85rem;
+}
+
+#skills h2 {
+    grid-column: 1 / -1;
+}
+
+@media (min-width: 700px) {
+    #skills {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 900px) {
+    .gallery {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+figure {
+    margin: 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+    background: var(--accent-soft);
+}
+
+figcaption {
+    padding: 0.7rem 0.85rem 0.9rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-family: system-ui, sans-serif;
+}
+
+.contact-intro {
+    margin: 0 0 1.1rem;
+    color: var(--muted);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    font-style: normal;
+}
+
+@media (min-width: 700px) {
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 1rem 1.1rem 1.05rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.6rem;
+    text-decoration: none;
+    color: var(--ink);
+    min-height: 7.2rem;
+}
+
+.contact-card:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.contact-card:first-child {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #f4f1ea;
+}
+
+.contact-card:first-child .contact-label,
+.contact-card:first-child .contact-hint {
+    color: #cfe8dd;
+}
+
+.contact-card:first-child:hover {
+    background: #174739;
+    border-color: #174739;
+}
+
+.contact-label {
+    font-family: system-ui, sans-serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.contact-value {
+    font-size: 1.05rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.contact-hint {
+    margin-top: auto;
+    padding-top: 0.55rem;
+    font-family: system-ui, sans-serif;
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+footer {
+    padding-top: 1rem;
+    padding-bottom: 2.5rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-family: system-ui, sans-serif;
+}
+
+code {
+    font-family: ui-monospace, monospace;
+    font-size: 0.9em;
+}
